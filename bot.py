@@ -13,8 +13,10 @@ MODEL_PATH = r"C:\Users\koval\Desktop\KataGo\kata1-b28c512nbt-s13255194368-d5935
 
 ENABLE_CALIBRATION = False
 
-TOP_LEFT_X, TOP_LEFT_Y = 78, 109
-BOTTOM_RIGHT_X, BOTTOM_RIGHT_Y = 881, 912
+TOP_LEFT_X = 78        # X coordinate of A19
+TOP_LEFT_Y = 109       # Y coordinate of A19
+BOTTOM_RIGHT_X = 881   # X coordinate of T1
+BOTTOM_RIGHT_Y = 912   # Y coordinate of T1
 
 MIN_THINK_TIME = 0.5
 MAX_THINK_TIME = 2.0
